@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Daftar</title>
+
+        <style>
+            body{
+                margin: 0;
+                font-family: arial, sans-serif;
+                background-color: #f7f9fc;
+
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+
+            .login-box{
+                background-color: white;
+                padding: 40px;
+                border-radius: 12px;
+                width: 250px;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+                text-align: center;
+            }
+
+            .input{
+                width: 92%;
+                padding: 10px;
+                margin-bottom: 10px;
+                border: none;
+                background-color: #e5e7eb;
+                border-radius: 5px;
+            }
+
+            .select {
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 20px;
+                border: none;
+                background-color: #e5e7eb;
+                border-radius: 5px;
+            }
+
+            .btn {
+                width: 100%;
+                padding: 12px;
+                background-color: #34459e;
+                color: white;
+                border: none;
+                font-weight: bold;
+                cursor: pointer;
+                margin-top: 1px;
+            }
+
+            .bottom-text {
+                font-size: 10px;
+                margin-top: 10px;
+            }
+
+            .bottom-text a {
+                color: blue;
+                text-decoration: underline;
+            }
+
+        </style>
+
+    </head>
+
+    <body>
+        <div class="login-box">
+            <input type="text" placeholder="Username" class="input">
+            <input type="password" placeholder="Kata Sandi" class="input">
+
+            <select class="select">
+                <option value=""disable selected hidden>Daftar Sebagai</option>
+                <option>Kader</option>
+                <option>User</option>
+            </select>
+
+            <button class="btn">DAFTAR</button>
+
+            <div class="bottom-text">Sudah Punya Akun? <a href="login.html">Masuk</a>
+            </div>
+        </div>
+    </body>
+</html>
